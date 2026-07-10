@@ -1,0 +1,42 @@
+{
+    "name": "imhcode/sdk",
+    "description": "Framework-agnostic PHP SDK for LocalVector semantic search engine",
+    "license": "MIT",
+    "type": "library",
+    "keywords": ["semantic-search", "vector", "search", "localvector", "embeddings"],
+    "homepage": "https://github.com/imhcode/localvector-sdk-php",
+    "require": {
+        "php": ">=8.1",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "nyholm/psr7": "^1.8"
+    },
+    "suggest": {
+        "guzzlehttp/guzzle": "Default HTTP transport implementation",
+        "nyholm/psr7": "PSR-17 factory implementation"
+    },
+    "autoload": {
+        "psr-4": {
+            "LocalVector\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LocalVector\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html build/coverage"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
